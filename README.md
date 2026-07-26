@@ -65,6 +65,7 @@ Instead of generating new questions, the system retrieves the most relevant peda
 
 <img width="633" height="446" alt="register" src="https://github.com/user-attachments/assets/5c0fad71-da28-4df3-a741-f8ea989188d2" />
 
+---
 
 ### Admin
 
@@ -114,6 +115,9 @@ Instead of generating new questions, the system retrieves the most relevant peda
 <img width="797" height="239" alt="historique_resultats" src="https://github.com/user-attachments/assets/006b9220-2f4d-455e-84d2-dca924384e15" />
 <img width="791" height="230" alt="historique_resultats1" src="https://github.com/user-attachments/assets/b7b1aa60-0eac-4de8-b889-08a44e923765" />
 
+---
+
+### Demo
 
 https://github.com/user-attachments/assets/d98a54ad-a88d-4c8f-94d5-40e8f99b9497
 
